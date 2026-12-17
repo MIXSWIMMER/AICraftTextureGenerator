@@ -45,7 +45,7 @@ enable_circular_padding(pipe.unet)
 # ==========================================
 # Текстовые промпты для проверки
 prompts = [
-    "iron sword item, pixel art, 16x16 texture, voxel item style, seamless"]
+    "solid fire, pixel art, 16x16 texture, voxel item style, seamless"]
 
 print("--> Генерация текстур...")
 for i, prompt in enumerate(prompts):
